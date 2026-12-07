@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOLTA ARENA — Street Futsal 5v5</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0b1020;
+    overflow: hidden;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+    background: #1d7a3a;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+    cursor: crosshair;
+  }
+  #help {
+    position: fixed; left: 10px; bottom: 8px;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 12px; line-height: 1.5;
+    pointer-events: none; user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="help">Move: WASD / Arrows &nbsp;·&nbsp; Pass: Space &nbsp;·&nbsp; Shoot: J or Click &nbsp;·&nbsp; Sprint: Shift (stamina) &nbsp;·&nbsp; Pause: P &nbsp;·&nbsp; Restart: R &nbsp;·&nbsp; Sound: M</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
